@@ -1,0 +1,46 @@
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(
+    0,
+    str(Path(__file__).resolve().parents[1] / "src")
+)
+
+from audit import classify_code
+
+
+class DelegationTests(unittest.TestCase):
+
+    def test_no_code(self):
+
+        self.assertEqual(
+            classify_code("0x"),
+            ("NO_CODE", None)
+        )
+
+    def test_delegation(self):
+
+        target = (
+            "1234567890abcdef"
+            "1234567890abcdef"
+            "12345678"
+        )
+
+        self.assertEqual(
+            classify_code("0xef0100" + target),
+            ("DELEGATED", "0x" + target)
+        )
+
+    def test_ordinary_code(self):
+
+        self.assertEqual(
+            classify_code("0x6001600055"),
+            ("ORDINARY_CODE", None)
+        )
+
+
+if __name__ == "__main__":
+
+    unittest.main()
