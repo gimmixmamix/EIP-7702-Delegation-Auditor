@@ -1,1 +1,46 @@
 
+[
+  {
+    "key": "ethereum",
+    "name": "Ethereum",
+    "chain_id": 1,
+    "rpc_env": "RPC_ETHEREUM"
+  },
+  {
+    "key": "bsc",
+    "name": "BNB Smart Chain",
+    "chain_id": 56,
+    "rpc_env": "RPC_BSC"
+  },
+  {
+    "key": "optimism",
+    "name": "Optimism",
+    "chain_id": 10,
+    "rpc_env": "RPC_OPTIMISM"
+  },
+  {
+    "key": "base",
+    "name": "Base",
+    "chain_id": 8453,
+    "rpc_env": "RPC_BASE"
+  },
+  {
+    "key": "linea",
+    "name": "Linea",
+    "chain_id": 59144,
+    "rpc_env": "RPC_LINEA"
+  },
+  {
+    "key": "scroll",
+    "name": "Scroll",
+    "chain_id": 534352,
+    "rpc_env": "RPC_SCROLL"
+  },
+  {
+    "key": "ink",
+    "name": "Ink",
+    "chain_id": 57073,
+    "rpc_env": "RPC_INK"
+  }
+]
+
